@@ -1,9 +1,4 @@
 {
   "groups": [],
-  "labels": [
-    {
-      "uniqueId": "enhancement",
-      "name": "Enhancement"
-    }
-  ]
+  "labels": []
 }

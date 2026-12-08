@@ -1,9 +1,17 @@
 {
   "groups": [],
   "tags": [
-    { "uniqueId": "account-access", "name": "Account Access" },
-    { "uniqueId": "password-recovery", "name": "Password Recovery" },
-    { "uniqueId": "security-tips", "name": "Security Tips" },
-    { "uniqueId": "tutorials", "name": "Tutorials" }
+    {
+      "uniqueId": "account-access",
+      "name": "account-access"
+    },
+    {
+      "uniqueId": "password-recovery",
+      "name": "password-recovery"
+    },
+    {
+      "uniqueId": "security-tips",
+      "name": "security-tips"
+    }
   ]
 }
