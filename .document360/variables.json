@@ -1,0 +1,9 @@
+{
+  "variables": [
+    {
+      "name": "product_name",
+      "global": true,
+      "value": "Acme Cloud"
+    }
+  ]
+}

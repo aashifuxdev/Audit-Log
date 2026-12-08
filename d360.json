@@ -23,6 +23,26 @@
           "langs": [
             "en"
           ],
+          "path": "page-category-folder/README.md"
+        }
+      ]
+    },
+    {
+      "paths": [
+        {
+          "langs": [
+            "en"
+          ],
+          "path": "forgot-password-steps.md"
+        }
+      ]
+    },
+    {
+      "paths": [
+        {
+          "langs": [
+            "en"
+          ],
           "path": "getting-started/README.md"
         }
       ],
