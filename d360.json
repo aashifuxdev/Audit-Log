@@ -941,6 +941,16 @@
               "langs": [
                 "en"
               ],
+              "path": "administration/manage-workspace-roles.md"
+            }
+          ]
+        },
+        {
+          "paths": [
+            {
+              "langs": [
+                "en"
+              ],
               "path": "administration/notification-monitor-role.md"
             }
           ]
