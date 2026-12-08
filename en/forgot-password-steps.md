@@ -1,9 +1,5 @@
 ---
 title: Forgot password steps
-tags:
-  - account-access
-  - password-recovery
-  - security-tips
 seo:
   title: "How to Recover a Forgotten Password: Step-by-Step Guide"
   description: Learn how to easily recover your forgotten password with our simple step-by-step guide. Regain access to your account quickly and securely.
@@ -12,6 +8,10 @@ display:
   outline: true
 feedback:
   comments: true
+tags:
+  - account-access
+  - password-recovery
+  - security-tips
 ---
 
 ## Steps to Recover a Forgotten Password
